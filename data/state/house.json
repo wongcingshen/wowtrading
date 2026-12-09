@@ -5,13 +5,13 @@
   {
    "id": 110,
    "name": "Alliance Auction House",
-   "listings": 210133,
+   "listings": 300669,
    "ruleset": 1
   },
   {
    "id": 111,
    "name": "Alliance Auction House",
-   "listings": 226952,
+   "listings": 315049,
    "ruleset": 1
   },
   {
@@ -23,13 +23,13 @@
   {
    "id": 119,
    "name": "Alliance Auction House",
-   "listings": 61860,
+   "listings": 83347,
    "ruleset": 1
   },
   {
    "id": 123,
    "name": "Alliance Auction House",
-   "listings": 57538,
+   "listings": 75854,
    "ruleset": 1
   }
  ],
